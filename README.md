@@ -1,6 +1,6 @@
 # Portfolio
 
-Personal site for Tejas Ravi Kumar — a single static page listing projects, stack and
+Personal site for Tejas Ravi Kumar. A single static page listing projects, stack and
 education.
 
 ## Stack
@@ -9,9 +9,9 @@ Plain HTML, CSS and a few lines of JavaScript. No build step, no dependencies.
 
 ## Files
 
-- `index.html` — the page
-- `styles.css` — all styling
-- `script.js` — scroll reveal, sticky nav state, footer year
+- `index.html`: the page
+- `styles.css`: all styling
+- `script.js`: scroll reveal, sticky nav state, footer year
 
 ## Run locally
 
