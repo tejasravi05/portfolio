@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tejas Ravi Kumar — Full-stack &amp; ML engineer</title>
+<meta name="description" content="Tejas Ravi Kumar — final-year Computer Science student at RV University, Bengaluru. Full-stack and machine learning projects in computer vision, healthcare and blockchain." />
+<meta name="theme-color" content="#0a0b0f" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top">Tejas<span class="dot">.</span></a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="glow" aria-hidden="true"></div>
+    <div class="wrap">
+      <p class="eyebrow"><span class="ping" aria-hidden="true"></span>Bengaluru, India</p>
+      <h1>Tejas Ravi Kumar</h1>
+      <p class="lede">
+        I build full-stack products and machine learning systems — from a number plate
+        reader that runs on a real image to an on-chain consent registry for health records.
+      </p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://github.com/tejasravi05" target="_blank" rel="noopener">
+          GitHub
+        </a>
+        <a class="btn" href="https://www.linkedin.com/in/tejas-ravi-kumar" target="_blank" rel="noopener">
+          LinkedIn
+        </a>
+      </div>
+      <ul class="facts">
+        <li>Final-year B.Tech (Hons), Computer Science</li>
+        <li>Minor in FinTech, RV University</li>
+        <li>Two internships: computer vision &amp; blockchain</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="work">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Selected work</h2>
+        <p>Things I built and can talk through end to end.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card reveal">
+          <div class="card-head">
+            <h3>Consent Ledger</h3>
+            <span class="chip">Blockchain</span>
+          </div>
+          <p>
+            An on-chain patient consent registry. Patients grant, scope and revoke a
+            provider's access to a record by hash, with expiry and an audit trail.
+            Hashes only — no patient data on chain.
+          </p>
+          <ul class="tags"><li>Solidity</li><li>Hardhat</li><li>Ethereum</li></ul>
+          <a class="card-link" href="https://github.com/tejasravi05/consent-ledger" target="_blank" rel="noopener">
+            View repo <span aria-hidden="true">↗</span>
+          </a>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-head">
+            <h3>Automatic Number Plate Recognition</h3>
+            <span class="chip">Computer vision</span>
+          </div>
+          <p>
+            YOLOv8 detects the plate, EasyOCR reads it, 88.3% end to end. I did the
+            dataset prep and augmentation myself; angled and low-light plates were the
+            hard cases. Wrapped in a Flask service so it runs on a real image.
+          </p>
+          <ul class="tags"><li>YOLOv8</li><li>EasyOCR</li><li>Flask</li></ul>
+          <span class="card-note">Built during a computer vision internship</span>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-head">
+            <h3>Tuberculosis Screening</h3>
+            <span class="chip">Machine learning</span>
+          </div>
+          <p>
+            Chest X-rays classified as TB-positive or normal with a CNN for features and
+            an SVM on top: 96% accuracy, 99% recall. I optimised for recall, because in a
+            screening tool a missed case is far worse than a false alarm.
+          </p>
+          <ul class="tags"><li>Python</li><li>CNN</li><li>SVM</li></ul>
+          <a class="card-link" href="https://github.com/tejasravi05/Health-AI-TB-Detection" target="_blank" rel="noopener">
+            View repo <span aria-hidden="true">↗</span>
+          </a>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-head">
+            <h3>Blood Donor Hub</h3>
+            <span class="chip">Full stack</span>
+          </div>
+          <p>
+            Matches donors to recipients by blood group and location, surfacing the nearest
+            compatible donors first. The hard part was the matching rules — compatibility
+            isn't just an exact group match. Won best project at RV University.
+          </p>
+          <ul class="tags"><li>JavaScript</li><li>Matching logic</li><li>Database design</li></ul>
+          <a class="card-link" href="https://github.com/tejasravi05/Blood-Donor-Hub" target="_blank" rel="noopener">
+            View repo <span aria-hidden="true">↗</span>
+          </a>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-head">
+            <h3>Stock Market Analysis</h3>
+            <span class="chip">Data</span>
+          </div>
+          <p>
+            A trading recommendation system that reads historical price data, applies
+            technical indicators and turns them into buy, sell or hold signals for intraday,
+            swing and positional strategies.
+          </p>
+          <ul class="tags"><li>Python</li><li>Pandas</li><li>NumPy</li></ul>
+          <a class="card-link" href="https://github.com/tejasravi05/Stock-Market-Analysis-" target="_blank" rel="noopener">
+            View repo <span aria-hidden="true">↗</span>
+          </a>
+        </article>
+
+        <article class="card card-muted reveal">
+          <div class="card-head">
+            <h3>Healthcare Records in Solidity</h3>
+            <span class="chip">Internship</span>
+          </div>
+          <p>
+            Contracts for tamper-evident consent and audit trails on health records. I had
+            never written Solidity before that internship; I learned it in a few weeks and
+            shipped contracts with tests.
+          </p>
+          <ul class="tags"><li>Solidity</li><li>Testing</li><li>Audit trails</li></ul>
+          <a class="card-link" href="https://github.com/tejasravi05/BlockchainHardhatProject" target="_blank" rel="noopener">
+            Related repo <span aria-hidden="true">↗</span>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap about">
+      <div class="section-head">
+        <h2>About</h2>
+      </div>
+      <div class="about-body">
+        <p>
+          I'm in my final year of a B.Tech (Hons) in Computer Science at RV University in
+          Bengaluru, with a minor in FinTech. Most of what I know comes from building
+          things that had to work: a vision pipeline that had to read plates at night, a
+          screening model where a miss mattered more than a false alarm, a matching engine
+          with rules that don't fit in an if-statement.
+        </p>
+        <p>
+          I've interned twice — once in computer vision, once writing Solidity for
+          healthcare records — and I'm looking for a full-stack or ML internship where I
+          own features end to end rather than follow a tutorial. I'm in Bengaluru and
+          available now.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="stack">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Stack</h2>
+        <p>What I reach for, roughly in order of how much I've used it.</p>
+      </div>
+      <div class="stack">
+        <div class="stack-group reveal">
+          <h3>Languages</h3>
+          <ul class="tags"><li>Python</li><li>JavaScript</li><li>TypeScript</li><li>Solidity</li><li>SQL</li></ul>
+        </div>
+        <div class="stack-group reveal">
+          <h3>ML &amp; vision</h3>
+          <ul class="tags"><li>YOLOv8</li><li>OpenCV</li><li>EasyOCR</li><li>scikit-learn</li><li>TensorFlow / Keras</li><li>Pandas</li></ul>
+        </div>
+        <div class="stack-group reveal">
+          <h3>Web</h3>
+          <ul class="tags"><li>React</li><li>Node.js</li><li>REST APIs</li><li>Flask</li></ul>
+        </div>
+        <div class="stack-group reveal">
+          <h3>Blockchain</h3>
+          <ul class="tags"><li>Solidity</li><li>Hardhat</li><li>Ethereum</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="education">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Education</h2>
+      </div>
+      <div class="edu reveal">
+        <div>
+          <h3>RV University, Bengaluru</h3>
+          <p>B.Tech (Hons), Computer Science · Minor in FinTech</p>
+        </div>
+        <span class="edu-date">2023 — 2027</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-contact" id="contact">
+    <div class="wrap">
+      <h2>Let's build something</h2>
+      <p>
+        I'm open to full-stack and ML internships in Bengaluru. The fastest way to reach me
+        is LinkedIn, or read the code on GitHub.
+      </p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://www.linkedin.com/in/tejas-ravi-kumar" target="_blank" rel="noopener">
+          Message me on LinkedIn
+        </a>
+        <a class="btn" href="https://github.com/tejasravi05" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p>© <span id="year">2026</span> Tejas Ravi Kumar</p>
+    <div class="footer-links">
+      <a href="https://github.com/tejasravi05" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/tejas-ravi-kumar" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
