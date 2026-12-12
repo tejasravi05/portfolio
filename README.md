@@ -23,4 +23,6 @@ python3 -m http.server 8000
 
 ## Deploy
 
-Deployed on Vercel. Any push to `main` redeploys.
+GitHub Pages, publishing the `main` branch from the repository root: <https://tejasravi05.github.io/portfolio/>.
+
+There is no build step. A push to `main` starts a Pages build that takes about a minute, and the new version is live when that build finishes.
