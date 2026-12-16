@@ -17,7 +17,14 @@
 <meta name="twitter:title" content="Tejas Ravi Kumar | Full-stack and ML engineer" />
 <meta name="twitter:description" content="Final-year Computer Science student at RV University, Bengaluru. Projects in computer vision, healthcare, fintech and blockchain." />
 <link rel="stylesheet" href="styles.css" />
-<script>document.documentElement.classList.add('js');</script>
+<script>
+  document.documentElement.classList.add('js');
+  // Sections start hidden only so they can fade in. If script.js never runs
+  // (blocked, offline, an error) the page would stay blank, so put it back.
+  window.addEventListener('load', function () {
+    if (!window.__revealReady) document.documentElement.classList.remove('js');
+  });
+</script>
 </head>
 <body>
 <a class="skip" href="#work">Skip to work</a>
