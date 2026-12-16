@@ -1,4 +1,6 @@
 (function () {
+  window.__revealReady = true;
+
   var nav = document.getElementById('nav');
   var year = document.getElementById('year');
 
