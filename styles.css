@@ -41,6 +41,14 @@ a { color: inherit; text-decoration: none; }
   padding: 0 24px;
 }
 
+/* Keyboard focus gets its own ring, in the site's colour, on top of the
+   browser default, which is faint on this background. */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
 .skip {
   position: absolute;
   left: -9999px;
