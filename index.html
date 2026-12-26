@@ -155,11 +155,12 @@
             <span class="chip">Machine learning</span>
           </div>
           <p>
-            Chest X-rays classified as TB-positive or normal with a CNN for features and
-            an SVM on top: 96% accuracy, 99% recall. I optimised for recall, because in a
-            screening tool a missed case is far worse than a false alarm.
+            A Keras CNN trained on chest X-rays classifies them as TB-positive or
+            normal: 96.43% accuracy, 99% recall on a 280-image held-out set, 164 ms per
+            image. I optimised for recall, because in a screening tool a missed case is
+            far worse than a false alarm.
           </p>
-          <ul class="tags"><li>Python</li><li>CNN</li><li>SVM</li></ul>
+          <ul class="tags"><li>Python</li><li>CNN</li><li>Keras</li></ul>
           <a class="card-link" href="https://github.com/tejasravi05/Health-AI-TB-Detection" target="_blank" rel="noopener">
             View repo <span aria-hidden="true">↗</span>
           </a>
@@ -308,3 +309,4 @@
 <script src="script.js" defer></script>
 </body>
 </html>
+
